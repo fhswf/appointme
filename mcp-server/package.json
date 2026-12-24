@@ -16,7 +16,7 @@
     "@modelcontextprotocol/sdk": "^1.32.0",
     "@sentry/node": "10.68.0",
     "@sentry/profiling-node": "10.68.0",
-    "axios": "^1.18.0",
+    "axios": "^1.22.0",
     "common": "workspace:*",
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
